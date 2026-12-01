@@ -6,7 +6,9 @@ existing LeetCode login, paste into the Python3 editor, review, and click Submit
 
 ## Run on Windows
 
-Install Python 3.10 or newer with Tkinter, then run:
+Install Python 3.10 or newer with Tkinter. Download and extract the repository ZIP, then double-click **Launch Companion.cmd**. You can also drag a saved Markdown report onto the launcher to open it directly.
+
+From a terminal, the equivalent command is:
 
     python companion.py
 
